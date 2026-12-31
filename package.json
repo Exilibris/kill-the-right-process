@@ -1,0 +1,23 @@
+{
+  "name": "kill-the-right-process",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A watchdog that stops a hung agent and its children, and never signals a process it cannot prove is its own.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "os": [
+    "linux"
+  ],
+  "scripts": {
+    "demo": "node demo/demo.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
